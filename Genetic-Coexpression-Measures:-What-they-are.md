@@ -1,0 +1,1 @@
+In the world of genetics, genes of numerous samples are expressed in the form of genetic coexpressions. Genetic coexpression networks are networks formed by genes, each in the form of nodes, to see any observable significant coexpression shared by these genes, which if so, will be connected by an edge. We will be looking  
