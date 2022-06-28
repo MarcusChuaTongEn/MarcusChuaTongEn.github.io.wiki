@@ -1,1 +1,3 @@
 This measure calculates the similarity of samples, between one another. The whole idea of this measure is that it is a median based calculation, meaning that extreme outliers will not affect the results of this measure as much as a mean based calculation would. This would mean that it is also a strong alternative to mean based measures, like Pearson's Correlation, which is prone to extreme outliers.
+
+Do note that this method measures through similarity and distance between datasets, where the values are calculated using the median values, as well as the median absolute deviation value
