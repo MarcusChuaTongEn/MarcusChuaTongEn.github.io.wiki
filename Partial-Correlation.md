@@ -6,3 +6,5 @@ Next, the variables should share a linear relationship.
 
 Your variables should also not have outliers, as outliers that are beyond the range could affect our results and lead to inaccuracies.
 
+Covariates should be present, as that is the primary purpose of utilising partial correlation, to remove variables not within your interest which could hinder with your results.
+
