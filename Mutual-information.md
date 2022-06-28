@@ -12,6 +12,8 @@ As seen below here, a venn diagram is a good example to show how mutual informat
 I would like to add that this is with the assumption that there is SOME FORM of dependency between the 2 variables. If the variables are INDEPEDENT, it would look something like this:
 
 
+![2022-06-28 (1)](https://user-images.githubusercontent.com/89768429/176102541-6eee52b8-1a33-46d5-85a2-d04d8722a793.png)
+
 
 
 
