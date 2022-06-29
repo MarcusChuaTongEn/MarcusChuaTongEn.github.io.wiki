@@ -5,3 +5,5 @@
 [[Mutual information]]
 
 [[Biweight midcorrelation]]
+
+[[Partial correlation]]
