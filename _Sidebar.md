@@ -9,3 +9,7 @@
 [[Biweight midcorrelation]]
 
 [[Partial correlation]]
+
+[[Cramér's V]]
+
+[[Conclusion]]
