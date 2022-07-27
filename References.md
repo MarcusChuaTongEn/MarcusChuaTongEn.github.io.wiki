@@ -28,3 +28,12 @@ https://electronicsdesk.com/hamming-codes.html
 
 EngMicroLectures. (2011). Hamming Distance and Parity [YouTube Video]. YouTube. https://www.youtube.com/watch?v=RXzqXzDapZs
 
+Song, L., Langfelder, P., & Horvath, S. (2012). Comparison of co-expression measures: mutual information, correlation, and model based indices. BMC Bioinformatics. https://doi.org/10.1186/1471-2105-13-328
+
+Aznar, P. (2021, March 31).  What is Mutual Information?. Quantdare. https://quantdare.com/what-is-mutual-information/
+
+Mutual information. (2022, July 8).Wikipedia. https://en.wikipedia.org/wiki/Mutual_information
+
+Latham, P., & Roudi, Y. (2009). Mutual information. Scholarpedia. https://doi.org/10.4249/scholarpedia.1658
+
+
