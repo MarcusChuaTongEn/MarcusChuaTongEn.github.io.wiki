@@ -4,7 +4,5 @@ Personally for me, this has been a fruitful experience. I had to self direct my 
 
 I had no clue this was what my final version of my portfolio would look like, making so many changes along the way to paint a clearer picture of what i really wanted to do. To be honest with all of you, this Guided Learning experience has further piqued my interest in the world of genetics, bioninformatics, as well as coding and even statistics. With this acquired knowledge, I feel so much more attentive and confident in my lessons, most especially in my Biological Data Analysis lessons, where many concepts are actually related to what I researched. I do hope that one day, i may put this knowledge into better use, if the situation ever arises.
 
-Thank you for reading!
-
 
 Thank you for reading!
